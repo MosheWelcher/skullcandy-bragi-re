@@ -1,0 +1,9 @@
+winrt-runtime
+winrt-Windows.Devices.Bluetooth
+winrt-Windows.Devices.Bluetooth.Rfcomm
+winrt-Windows.Devices.Enumeration
+winrt-Windows.Foundation
+winrt-Windows.Foundation.Collections
+winrt-Windows.Networking
+winrt-Windows.Networking.Sockets
+winrt-Windows.Storage.Streams
